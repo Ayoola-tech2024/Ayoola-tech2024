@@ -16,6 +16,7 @@
   <a href="https://www.npmjs.com/~damisile_ayoola"><img src="https://img.shields.io/badge/npm-Packages-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm" /></a>
   <a href="https://glama.ai/mcp/servers/Ayoola-tech2024/fixmcp"><img src="https://img.shields.io/badge/Glama-Verified_MCP-10B981?style=flat-square" alt="Glama Verified MCP" /></a>
   <a href="https://github.com/Ayoola-tech2024?tab=followers"><img src="https://img.shields.io/github/followers/Ayoola-tech2024?style=flat-square&logo=github&color=181717" alt="Followers"/></a>
+  <a href="https://hits.sh/github.com/Ayoola-tech2024/Ayoola-tech2024/"><img src="https://hits.sh/github.com/Ayoola-tech2024/Ayoola-tech2024.svg?style=flat-square&label=Profile%20Views&color=0e75b6" alt="Profile Views"/></a>
   <a href="https://www.linkedin.com/in/damisile-ayoola-096a7b382"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://x.com/damisiledev"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
   <a href="https://damisile.name.ng"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=flat-square&logo=Google-Chrome&logoColor=white" alt="Portfolio"/></a>
